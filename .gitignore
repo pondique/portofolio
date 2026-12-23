@@ -1,0 +1,6 @@
+# file asli TANPA watermark: jangan pernah ikut diunggah
+asli/
+perbandingan/
+*.py
+__pycache__/
+.claude/
